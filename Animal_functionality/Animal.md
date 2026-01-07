@@ -2,6 +2,23 @@
 
 
 
+
+\## A dog
+
+
+
+Isn't this the cutest dog!
+
+
+
+!\[A cartoon of a dog](../dog.png)
+
+
+
+Its name is Rover.
+
+
+
 \## A cat
 
 
@@ -15,4 +32,3 @@ This is the cat that rules the house!
 
 
 Its name is Socks.
-
